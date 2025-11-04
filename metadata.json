@@ -1,0 +1,8 @@
+{
+  "name": "ConnectSphere (فضاء التواصل)",
+  "description": "A private chat and call application that allows you to connect with a friend using a unique, shareable room link and code. Features AI-powered reply suggestions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
